@@ -1,7 +1,3 @@
-Welcome to the ArkGameFrame wiki!
+Welcome to the ARK wiki!
 
-English:
-
-
-
-简体中文:
+Read the document on our website: [https://quadhex.io/document](https://quadhex.io/document)
