@@ -1,3 +1,3 @@
 Welcome to the ARK wiki!
 
-Read the document on our website: [https://quadhex.io/document](https://quadhex.io/document)
+Read the document on our [document website](https://docs.arlnx.com/ARK).
